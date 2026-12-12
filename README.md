@@ -1,5 +1,7 @@
 # skill-sct-2 — Marketplace plugin thứ 2 của Sở Công Thương Lào Cai
 
+> **ĐÃ NGỪNG DÙNG từ tối 25/7/2026.** Sáu plugin ở đây đã gộp trở lại marketplace duy nhất [`Trangsct/skill-sct`](https://github.com/Trangsct/skill-sct) (xem README kho đó, dòng "gộp trở lại MỘT marketplace duy nhất"). Bản ở kho này dừng ở tháng 7/2026 và đã cũ rất nhiều (đối chiếu 12/12/2026: `sct-laocai-org-vn` 2.0.3 ở đây, 2.23.0 ở skill-sct; `dacn-sct-vn` 1.1.2 / 1.22.2; `pccc-sct-vn` 1.1.2 / 1.11.0; `quy-hoach-ct-vn` 1.0.2 / 1.13.0; `bpb-sct-vn` 1.0.2 / 1.9.0; `vbhc-pdf-reader-vn` 2.0.2 / 2.1.3). Nếu claude.ai còn cài marketplace `skill-sct-2` thì gỡ (Settings → Plugins → Remove), chỉ dùng `Trangsct/skill-sct`. Phần dưới giữ để tra lịch sử.
+
 Tách từ repo [`skill-sct`](https://github.com/Trangsct/skill-sct) ngày 25/7/2026. Lý do: marketplace `skill-sct` trên claude.ai **chỉ cập nhật nội dung 12 plugin đã cài từ lần Add đầu tiên, không nạp thêm entry mới** (đã thử đủ: nâng version, đổi thứ tự, Remove → Add lại — 6 plugin bổ sung sau không bao giờ xuất hiện). Giải pháp: đưa 6 plugin đó vào marketplace mới tinh để lần Add nhận trọn danh sách.
 
 **Cách dùng trên claude.ai:** Settings → Plugins → Add → nhập `Trangsct/skill-sct-2` → Sync → bật 6 plugin. Add song song với `Trangsct/skill-sct` (12 plugin) để đủ bộ 18.
